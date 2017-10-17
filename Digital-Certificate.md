@@ -412,7 +412,7 @@ KeyIdentifier [
 
 操作系统层面，一般都有一个集中管理证书的：比如window以IE为入口；mac以safari为入口。在Mac下，以Mac工具打开``passport.cer``证书文件：
 
-![](assets/cert-macview-passport.png)
+![](https://user-images.githubusercontent.com/23731186/31650900-0b20f27a-b2df-11e7-8eb2-e1f7b1308582.png)
 
 这个功能就好比：``keytool -printcert``。
 
