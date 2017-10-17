@@ -72,7 +72,7 @@ $ keytool
 ## 演示操作
 
 
-![](assets/keystore.png)
+![](https://user-images.githubusercontent.com/23731186/31650843-dc5fcb6e-b2de-11e7-9394-87031b556690.png)
 
 图中第4步，分发证书的``passport.cer``的时候，既可以从1步到第4步，通过CA签发；也可以直接自己导出证书，相当于自签发（只不过没有CA担保）。
 
